@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 560">
+  <rect x="18" y="18" width="484" height="480" fill="none" stroke="#202020" stroke-width="16"/>
+  <path d="M405 48 421 88 464 89 430 115 442 157 405 132 369 157 381 115 347 89 390 88Z" fill="none" stroke="#202020" stroke-width="7" stroke-linejoin="miter"/>
+  <path d="M405 48 405 132 369 157 381 115 347 89 390 88Z" fill="#202020"/>
+  <path d="M405 48 421 88 464 89 430 115 442 157 405 132Z" fill="none" stroke="#202020" stroke-width="5"/>
+  <text x="30" y="420" fill="#202020" font-family="Arial, Helvetica, sans-serif" font-size="91" font-weight="700" letter-spacing="-6">Msource</text>
+  <text x="38" y="458" fill="#202020" font-family="Arial, Helvetica, sans-serif" font-size="16" letter-spacing=".4">STUDY HARD, STUDY WITH M</text>
+  <text x="502" y="535" fill="#202020" text-anchor="end" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700">ESTD. 2026</text>
+</svg>
