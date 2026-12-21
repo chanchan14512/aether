@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 420 420">
+  <defs>
+    <pattern id="dots" width="5.5" height="5.5" patternUnits="userSpaceOnUse">
+      <circle cx="1.7" cy="1.7" r="1.05" fill="#78A7E8"/>
+    </pattern>
+    <radialGradient id="fade">
+      <stop offset="0" stop-color="#78A7E8" stop-opacity=".95"/>
+      <stop offset=".68" stop-color="#78A7E8" stop-opacity=".72"/>
+      <stop offset="1" stop-color="#78A7E8" stop-opacity="0"/>
+    </radialGradient>
+    <mask id="soft">
+      <circle cx="210" cy="210" r="204" fill="url(#fade)"/>
+    </mask>
+  </defs>
+  <circle cx="210" cy="210" r="204" fill="url(#dots)" mask="url(#soft)"/>
+  <g fill="none" stroke="#78A7E8" opacity=".78">
+    <circle cx="210" cy="210" r="28" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="40" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="52" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="64" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="76" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="88" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="100" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="112" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="124" stroke-width="1.5"/>
+    <circle cx="210" cy="210" r="136" stroke-width="1.5"/>
+  </g>
+</svg>
