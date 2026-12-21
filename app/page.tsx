@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowDownRight, ArrowRight, BookOpen, Search, Sparkles } from "lucide-react";
+import { ArrowDownRight, ArrowRight, BookOpen, Sparkles } from "lucide-react";
 
 const collections = [
   {
@@ -31,7 +31,7 @@ const collections = [
 
 export default function Home() {
   return (
-    <main>
+    <main id="top">
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Aether Research home">
           <span className="brand-aether">aether<span>.</span></span>
