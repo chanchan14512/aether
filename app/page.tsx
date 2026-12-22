@@ -34,16 +34,17 @@ export default function Home() {
     <main id="top">
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Aether Research home">
-          <span className="brand-aether">aether<span>.</span></span>
-          <span className="brand-divider" />
           <Image
             src="/msource-logo.svg"
-            alt="Msource"
-            width={42}
-            height={45}
+            alt="Msource logo"
+            width={52}
+            height={56}
             className="msource-mark"
             priority
+            unoptimized
           />
+          <span className="brand-divider" />
+          <span className="brand-aether">aether<span>.</span></span>
           <span className="brand-by">A MSOURCE PROJECT</span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
