@@ -433,3 +433,68 @@ a { color: inherit; text-decoration: none; }
  .pro-email { font-size:9px; }
  .inner-footer { flex-direction:column; align-items:flex-start; }
 }
+
+
+/* First-visit introduction: Aether Pro followed by Msource */
+.welcome-backdrop {
+  position: fixed; inset: 0; z-index: 1000;
+  display: grid; place-items: center; padding: 22px;
+  background: rgba(18, 22, 29, .68); backdrop-filter: blur(7px);
+}
+.welcome-modal {
+  width: min(680px, 100%); position: relative;
+  background: #faf9f6; color: #171717;
+  padding: clamp(25px, 5vw, 48px);
+  box-shadow: 0 24px 90px rgba(0,0,0,.25);
+  border-top: 3px solid #79a8e8;
+  animation: welcome-enter .28s ease-out both;
+}
+@keyframes welcome-enter { from { opacity:0; transform:translateY(12px) } to { opacity:1; transform:translateY(0) } }
+.welcome-close {
+  position:absolute; right:19px; top:18px; width:34px; height:34px;
+  display:grid; place-items:center; border:1px solid #deddd8;
+  background:transparent; cursor:pointer; color:#555;
+}
+.welcome-topline { display:flex; justify-content:space-between; gap:15px; padding-right:43px; color:#85857e; font:9px var(--mono); letter-spacing:1.1px; }
+.welcome-slide { min-height:340px; padding:36px 0 25px; }
+.welcome-symbol {
+  width:49px; height:49px; display:grid; place-items:center;
+  margin-bottom:27px; color:#5f91d2; background:#edf3fa; border:1px solid #d7e3f1;
+}
+.welcome-msource-symbol { color:#171717; background:#f0f0ed; border-color:#deddd8; }
+.welcome-slide h2 { margin:15px 0 16px; font-size:clamp(39px,7vw,59px); line-height:1.04; letter-spacing:-.07em; font-weight:500; }
+.welcome-slide h2 em { color:#6e9fe0; font-family:var(--serif); font-weight:500; }
+.welcome-slide > p:not(.welcome-lead) { max-width:540px; color:#686861; font-size:13px; line-height:1.9; margin:12px 0; }
+.welcome-lead { margin:0 0 15px; font-size:16px; font-weight:600; }
+.welcome-inline-link { display:inline-flex; align-items:center; gap:10px; margin-top:12px; color:#477fc8; font-size:12px; }
+.welcome-controls { display:flex; justify-content:space-between; align-items:center; padding-top:18px; border-top:1px solid var(--line); }
+.welcome-dots { display:flex; gap:7px; }
+.welcome-dots span { width:7px; height:7px; border-radius:50%; background:#d4d4ce; }
+.welcome-dots span.active { background:#6e9fe0; }
+.welcome-buttons { display:flex; align-items:center; gap:18px; }
+.welcome-next, .welcome-back { display:inline-flex; align-items:center; gap:10px; padding:12px 15px; cursor:pointer; font:9px var(--mono); letter-spacing:.7px; }
+.welcome-next { background:#171717; color:#fff; border:1px solid #171717; }
+.welcome-back { background:transparent; color:#555; border:1px solid #deddd8; }
+.welcome-footer { display:flex; align-items:center; gap:8px; margin-top:25px; color:#85857e; font:8px var(--mono); letter-spacing:1px; }
+.welcome-footer svg { color:#6e9fe0; }
+.founder-section { padding:95px 12vw; display:grid; grid-template-columns:.85fr 1.15fr; gap:9%; border-bottom:1px solid var(--line); }
+.founder-heading h2 { margin:25px 0 18px; font-size:clamp(40px,5vw,62px); line-height:1.04; letter-spacing:-.07em; font-weight:500; }
+.founder-heading h2 em { color:#6e9fe0; font-family:var(--serif); font-weight:500; }
+.founder-heading > p { max-width:390px; color:#686861; font-size:13px; line-height:1.9; }
+.achievement-list { border-top:1px solid var(--line); }
+.achievement-intro { display:flex; align-items:center; gap:10px; padding:17px 0; color:#777770; font:9px var(--mono); letter-spacing:1px; border-bottom:1px solid var(--line); }
+.achievement-intro svg { color:#6e9fe0; }
+.achievement-row { display:grid; grid-template-columns:39px 1fr auto; gap:15px; align-items:center; padding:20px 0; border-bottom:1px solid var(--line); }
+.achievement-place { color:#6e9fe0; font:12px var(--mono); }
+.achievement-row h3 { margin:0 0 5px; font-size:14px; font-weight:600; }
+.achievement-row p { margin:0; color:#777770; font-size:11px; line-height:1.6; }
+.achievement-event { color:#85857e; font:8px var(--mono); letter-spacing:.7px; text-align:right; }
+@media(max-width:700px) {
+ .welcome-backdrop { padding:12px; }
+ .welcome-modal { padding:25px 22px; }
+ .welcome-slide { min-height:390px; padding-top:29px; }
+ .welcome-topline { font-size:8px; }
+ .founder-section { padding:70px 7vw; grid-template-columns:1fr; gap:38px; }
+ .achievement-row { grid-template-columns:30px 1fr; gap:11px; }
+ .achievement-event { grid-column:2; text-align:left; }
+}
