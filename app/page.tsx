@@ -44,7 +44,19 @@ export default function Home() {
             unoptimized
           />
           <span className="brand-divider" />
-          <span className="brand-aether">aether<span>.</span></span>
+          <Image
+            src="/aether-mark.svg"
+            alt="Aether Research symbol"
+            width={40}
+            height={40}
+            className="aether-header-mark"
+            priority
+            unoptimized
+          />
+          <span className="aether-wordmark">
+            <span className="brand-aether">aether<span>.</span></span>
+            <span className="aether-research-label">RESEARCH</span>
+          </span>
           <span className="brand-by">A MSOURCE PROJECT</span>
         </Link>
         <nav className="main-nav" aria-label="Main navigation">
