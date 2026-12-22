@@ -358,3 +358,16 @@ a { color: inherit; text-decoration: none; }
  .pro-gate { padding:45px 7vw 70px; }
  .gate-panel { padding:20px; }
 }
+
+.pro-login-form { display:grid; gap:10px; margin-top:22px; }
+.pro-login-form label { color:#777770; font:9px var(--mono); letter-spacing:1px; }
+.pro-login-form input { width:100%; border:1px solid #d7d7d0; background:#fff; padding:14px 15px; color:#222; font:13px var(--mono); outline:none; }
+.pro-login-form input:focus { border-color:#6e9fe0; }
+.pro-login-form button,.pro-logout button { display:flex; align-items:center; justify-content:center; gap:10px; width:100%; border:0; padding:14px 18px; background:#191919; color:#fff; font:10px var(--mono); letter-spacing:1px; cursor:pointer; }
+.pro-login-form button:disabled { opacity:.5; cursor:wait; }
+.pro-login-error { color:#a43d36 !important; margin:0 !important; font-size:11px !important; }
+.pro-footnote { color:#898981; font-size:10px; }
+.pro-unlocked h2 { margin:22px 0 8px; font-size:24px; font-weight:500; }
+.pro-placeholder { padding:14px; background:#fff; border:1px dashed #d7d7d0; }
+.pro-logout { max-width:220px; margin:0 auto; }
+.pro-logout button { background:transparent; color:#666; border:1px solid #d7d7d0; }
