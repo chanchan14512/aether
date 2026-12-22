@@ -21,8 +21,11 @@ a { color: inherit; text-decoration: none; }
   position: relative; z-index: 5; background: rgba(250,249,246,.94);
 }
 .brand-lockup { display: flex; align-items: center; gap: 13px; min-width: 250px; flex-shrink: 0; }
-.brand-aether { font-size: 27px; font-weight: 700; letter-spacing: -2px; }
+.brand-aether { font-size: 27px; font-weight: 700; letter-spacing: -2px; line-height: 1; }
 .brand-aether span { color: var(--blue); }
+.aether-header-mark { display: block; width: 37px; height: 37px; object-fit: contain; flex: 0 0 37px; opacity: 1; filter: none; }
+.aether-wordmark { display: flex; flex-direction: column; justify-content: center; gap: 3px; }
+.aether-research-label { font: 8px var(--mono); letter-spacing: 2px; color: #555; }
 .brand-divider { height: 27px; width: 1px; background: #c9c8c2; margin: 0 2px; }
 .msource-mark { display: block; width: 46px; height: 49px; object-fit: contain; object-position: center; flex: 0 0 46px; opacity: 1; filter: none; }
 .brand-by { font: 9px var(--mono); letter-spacing: 1.1px; line-height: 1.5; max-width: 72px; color: #555; }
@@ -106,6 +109,8 @@ a { color: inherit; text-decoration: none; }
   .site-header { height: 72px; }
   .main-nav { display: none; }
   .brand-aether { font-size: 24px; }
+  .aether-header-mark { width: 32px; height: 32px; flex-basis: 32px; }
+  .aether-research-label { font-size: 7px; letter-spacing: 1.6px; }
   .brand-by { font-size: 8px; }
   .msource-mark { width: 39px; height: 42px; flex-basis: 39px; }
   .header-cta { padding: 10px 11px; font-size: 9px; gap: 7px; }
