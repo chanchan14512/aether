@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, ArrowDownRight, BookOpen, Layers3, ExternalLink, LockKeyhole } from "lucide-react";
+import { ArrowRight, ArrowDownRight, LockKeyhole } from "lucide-react";
 
 const areas = [
   { title: "History", slug: "history", description: "People, periods, civilisations and events." },
