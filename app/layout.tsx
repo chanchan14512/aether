@@ -14,7 +14,15 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body>{children}</body>
+      <body>
+        {children}
+        <a
+          href="https://msource-delta.vercel.app/"
+          style={{ position: "fixed", right: 18, bottom: 18, zIndex: 50, padding: "11px 14px", background: "#171717", color: "#fff", fontSize: 10, letterSpacing: "1px", fontFamily: "DM Mono, monospace", border: "1px solid rgba(255,255,255,.18)" }}
+        >
+          ← BACK TO MSOURCE
+        </a>
+      </body>
     </html>
   );
 }
