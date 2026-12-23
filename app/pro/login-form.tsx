@@ -13,7 +13,7 @@ export default function ProLoginForm() {
     setError("");
     setLoading(true);
     try {
-      const response = await fetch("/api/pro/login", {
+      const response = await fetch("/aether/api/pro/login", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({ password }),
