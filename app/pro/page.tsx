@@ -34,7 +34,7 @@ export default async function ProPage() {
           {curriculumSections.map((section,index)=><Link href={`/pro/${section.id}`} className="pro-curriculum-row" key={section.id}><span>{String(index+1).padStart(2,"0")}</span><div><strong>{section.title}</strong><small>ADVANCED NOTES · COMING SOON</small></div><ArrowRight size={17}/></Link>)}
         </div>
         <p className="pro-footnote">The Pro library follows the same curriculum structure as the public Repository, with a separate collection of more detailed notes.</p>
-        <form action="/api/pro/logout" method="post" className="pro-logout"><button type="submit">SIGN OUT</button></form>
+        <form action="/aether/api/pro/logout" method="post" className="pro-logout"><button type="submit">SIGN OUT</button></form>
       </>}
     </section>
     <footer className="inner-footer"><span>AETHER PRO · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
