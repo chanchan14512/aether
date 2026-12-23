@@ -1,0 +1,19 @@
+# Dependencies
+/node_modules
+
+# Next.js
+/.next/
+/out/
+/build/
+
+# Local environment files
+.env*
+!.env.example
+
+# Deployment
+.vercel
+
+# Local OS/editor files
+.DS_Store
+*.pem
+*.tsbuildinfo
