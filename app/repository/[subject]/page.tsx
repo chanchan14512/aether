@@ -1,3 +1,4 @@
+import NetworkFooter from "@/app/components/network-footer";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ArrowLeft, BookOpen, LockKeyhole } from "lucide-react";
@@ -33,7 +34,7 @@ export default async function CurriculumSectionPage({ params }: { params: Promis
         </div>
         <Link className="pro-related-link" href={`/pro/${section.id}`}><LockKeyhole size={16}/><span>Looking for the advanced collection?</span><strong>Explore this section in Aether Pro <span aria-hidden="true">→</span></strong></Link>
       </section>
-      <footer className="inner-footer"><span>AETHER RESEARCH · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
+      <NetworkFooter />
     </main>
   );
 }
