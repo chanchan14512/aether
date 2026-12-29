@@ -1,5 +1,4 @@
 import NetworkFooter from "@/app/components/network-footer";
-import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ExternalLink, Trophy } from "lucide-react";
 import { curriculumTheme } from "@/lib/curriculum";
