@@ -1,3 +1,4 @@
+import NetworkFooter from "@/app/components/network-footer";
 import Link from "next/link";
 import { ArrowLeft } from "lucide-react";
 import { curriculumSections, curriculumTheme } from "@/lib/curriculum";
@@ -22,7 +23,7 @@ export default function RepositoryPage() {
         <SectionList sections={curriculumSections} />
       </section>
       <p className="content-note">The section structure is ready. Official subtopic titles and academic notes will be added when released.</p>
-      <footer className="inner-footer"><span>AETHER RESEARCH · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
+      <NetworkFooter />
     </main>
   );
 }
