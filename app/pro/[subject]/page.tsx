@@ -1,3 +1,4 @@
+import NetworkFooter from "@/app/components/network-footer";
 import Link from "next/link";
 import { notFound, redirect } from "next/navigation";
 import { cookies } from "next/headers";
@@ -33,6 +34,6 @@ export default async function ProCurriculumPage({ params }: { params: Promise<{ 
       <div className="empty-library pro-empty"><BookOpen size={20}/><div><strong>Pro notes are being prepared.</strong><p>This section is reserved for the advanced Aether Pro collection. Detailed notes will appear here once they are ready for publication.</p></div></div>
       <Link href="/pro" className="text-link">Return to the Pro library</Link>
     </section>
-    <footer className="inner-footer"><span>AETHER PRO · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
+    <NetworkFooter />
   </main>;
 }
