@@ -1,3 +1,4 @@
+import NetworkFooter from "@/app/components/network-footer";
 import Link from "next/link";
 import { cookies } from "next/headers";
 import { ArrowLeft, ArrowRight, LockKeyhole, Mail } from "lucide-react";
@@ -37,6 +38,6 @@ export default async function ProPage() {
         <form action="/aether/api/pro/logout" method="post" className="pro-logout"><button type="submit">SIGN OUT</button></form>
       </>}
     </section>
-    <footer className="inner-footer"><span>AETHER PRO · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
+    <NetworkFooter />
   </main>;
 }
