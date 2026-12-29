@@ -1,3 +1,4 @@
+import NetworkFooter from "@/app/components/network-footer";
 import Image from "next/image";
 import Link from "next/link";
 import { ArrowLeft, ArrowRight, ExternalLink, Trophy } from "lucide-react";
@@ -24,10 +25,10 @@ export default function AboutPage() {
     </section>
 
     <section className="about-columns">
-      <article><div className="section-kicker">THE ACADEMIC CONTENT</div><div className="about-logo"><Image src="/aether/aether-mark.svg" alt="Aether symbol" width={45} height={45}/></div><h2>Aether Research</h2><p>Aether is the knowledge repository. It focuses on what scholars need to know: detailed, long-form academic notes organised by the official WSC curriculum subtopics. Each subtopic has its own section, with resources added as they are prepared.</p><p className="pronunciation">AETHER · PRONOUNCED “EE-THƏR”</p><Link href="/repository" className="text-link">Explore the repository <ArrowRight size={15}/></Link></article>
+      <article><div className="section-kicker">THE ACADEMIC CONTENT</div><div className="about-logo"><img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png" alt="Aether Research" className="aether-about-logo"/></div><h2>Aether Research</h2><p>Aether is the knowledge repository. It focuses on what scholars need to know: detailed, long-form academic notes organised by the official WSC curriculum subtopics. Each subtopic has its own section, with resources added as they are prepared.</p><p className="pronunciation">AETHER · PRONOUNCED “EE-THƏR”</p><Link href="/repository" className="text-link">Explore the repository <ArrowRight size={15}/></Link></article>
       <article><div className="section-kicker">THE WIDER PLATFORM</div><div className="about-logo msource-wordmark">MS</div><h2>Msource</h2><p>Msource is the wider platform and infrastructure supporting WSC preparation. It focuses on study methods, competition skills, debate, writing, Scholars Challenge and Scholars Bowl preparation. Aether complements Msource by concentrating on academic curriculum knowledge.</p><a className="button-primary" href="https://msource-delta.vercel.app" target="_blank" rel="noreferrer">Visit Msource <ExternalLink size={15}/></a></article>
     </section>
     <section className="about-note"><div className="section-kicker">THE 2027 THEME</div><h2>{curriculumTheme}<span>.</span></h2><p>The official curriculum subtopics will form the individual sections of Aether Research. The structure is prepared in advance, while article content will be added once the curriculum is available and the notes are ready.</p></section>
-    <footer className="inner-footer"><span>AETHER RESEARCH · A MSOURCE PROJECT</span><span>© 2026 AETHER RESEARCH</span></footer>
+    <NetworkFooter />
   </main>;
 }
