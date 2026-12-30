@@ -20,7 +20,7 @@ export default async function ProPage() {
       <div className="advance-brand-lockup"><img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-advance-logo.png" alt="Aether Advance" /><div><span>AN AETHER RESEARCH DIVISION</span><strong>ADVANCED ACADEMIC COLLECTION</strong></div></div>
       <div className="section-kicker advance-kicker">RESTRICTED RESEARCH DIVISION</div>
       <h1>Aether <span>Advance.</span></h1>
-      <p className="gate-lead">A deeper academic collection following the same WSC 2027 curriculum. Pro is reserved for approved readers and focuses on exceptionally detailed, advanced academic notes.</p>
+      <p className="gate-lead">A deeper academic collection following the same WSC 2027 curriculum. Advance is reserved for approved readers and focuses on exceptionally detailed, advanced academic notes.</p>
       {!authorised ? <>
         <div className="gate-panel">
           <div className="gate-panel-title"><Mail size={17}/> REQUEST ACCESS</div>
