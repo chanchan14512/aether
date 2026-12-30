@@ -570,3 +570,86 @@ a { color: inherit; text-decoration: none; }
   .advance-brand-lockup > div { padding:10px 0 0; border-left:0; border-top:1px solid var(--advance-orange-line); }
   .advance-home-logo { width:64px; height:64px; }
 }
+
+
+/* Refined motion system: quiet entrances, responsive hover states, and accessible motion */
+:root {
+  --motion-fast: 180ms;
+  --motion-base: 280ms;
+  --motion-slow: 520ms;
+  --motion-ease: cubic-bezier(.22,.68,0,1);
+}
+html { scroll-behavior: smooth; }
+a, button, input, .collection-card, .curriculum-row, .pro-curriculum-row,
+.network-footer-partners a, .advance-brand-lockup img, .welcome-modal {
+  transition-timing-function: var(--motion-ease);
+}
+a, button, input, .collection-card, .curriculum-row, .pro-curriculum-row {
+  transition-duration: var(--motion-base);
+}
+button, a, input { -webkit-tap-highlight-color: transparent; }
+:where(a, button, input, textarea, select):focus-visible {
+  outline: 2px solid var(--blue);
+  outline-offset: 4px;
+}
+.button-primary, .header-cta, .welcome-next, .welcome-back,
+.pro-login-form button, .pro-email {
+  transition: background-color var(--motion-base) var(--motion-ease),
+              color var(--motion-base) var(--motion-ease),
+              border-color var(--motion-base) var(--motion-ease),
+              transform var(--motion-base) var(--motion-ease),
+              box-shadow var(--motion-base) var(--motion-ease);
+}
+.button-primary:hover, .header-cta:hover, .welcome-next:hover,
+.welcome-back:hover, .pro-login-form button:hover, .pro-email:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 22px rgba(25,25,25,.09);
+}
+.main-nav a, .text-link, .header-cta, .network-footer-bottom a {
+  transition: color var(--motion-fast) ease, opacity var(--motion-fast) ease;
+}
+.collection-card, .curriculum-row, .pro-curriculum-row {
+  transition: background-color var(--motion-base) var(--motion-ease),
+              padding var(--motion-base) var(--motion-ease),
+              transform var(--motion-base) var(--motion-ease),
+              border-color var(--motion-base) var(--motion-ease);
+}
+.collection-card:hover { transform: translateY(-3px); }
+.card-arrow { transition: transform var(--motion-base) var(--motion-ease); }
+.collection-card:hover .card-arrow { transform: rotate(-90deg) translateX(4px); }
+.advance-brand-lockup {
+  animation: advance-lockup-in 620ms var(--motion-ease) both;
+}
+.advance-brand-lockup img {
+  transition: transform 420ms var(--motion-ease), opacity 420ms ease;
+}
+.advance-brand-lockup:hover img { transform: translateY(-2px) scale(1.015); }
+.pro-page .pro-login-form button:hover { background:#3a302a; }
+.hero-copy { animation: aether-rise 760ms var(--motion-ease) both; }
+.hero-orbit { animation: aether-orbit-in 1100ms var(--motion-ease) both; }
+.hero-foot { animation: aether-fade-in 900ms 180ms ease both; }
+@keyframes aether-rise {
+  from { opacity:0; transform:translateY(18px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@keyframes aether-orbit-in {
+  from { opacity:0; transform:translateY(-48%) scale(.96); }
+  to { opacity:.94; transform:translateY(-53%) scale(1); }
+}
+@keyframes aether-fade-in {
+  from { opacity:0; }
+  to { opacity:1; }
+}
+@keyframes advance-lockup-in {
+  from { opacity:0; transform:translateY(10px); }
+  to { opacity:1; transform:translateY(0); }
+}
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior:auto; }
+  *, *::before, *::after {
+    animation-duration: .01ms !important;
+    animation-iteration-count: 1 !important;
+    scroll-behavior: auto !important;
+    transition-duration: .01ms !important;
+  }
+}
