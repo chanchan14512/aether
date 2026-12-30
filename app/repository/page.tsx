@@ -9,7 +9,7 @@ export default function RepositoryPage() {
     <main className="inner-page">
       <header className="inner-header">
         <Link href="/" className="inner-brand">aether<span>.</span><small>RESEARCH</small></Link>
-        <nav><Link href="/about">About</Link><Link href="/pro">Aether Pro</Link></nav>
+        <nav><Link href="/about">About</Link><Link href="/pro">Aether Advance</Link></nav>
       </header>
       <section className="inner-hero">
         <Link href="/" className="back-link"><ArrowLeft size={14}/> HOME</Link>
