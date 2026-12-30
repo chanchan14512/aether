@@ -16,7 +16,7 @@ export default function Home() {
           <img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png" alt="Aether Research" className="aether-header-full-logo" />
           <span className="brand-by">A MSOURCE PROJECT</span>
         </Link>
-        <nav className="main-nav" aria-label="Main navigation"><Link href="/repository">Repository</Link><Link href="/about">About</Link><Link href="/pro">Aether Pro</Link></nav>
+        <nav className="main-nav" aria-label="Main navigation"><Link href="/repository">Repository</Link><Link href="/about">About</Link><Link href="/pro">Aether Advance</Link></nav>
         <Link className="header-cta" href="/repository">Explore notes <ArrowRight size={15} /></Link>
       </header>
       <section className="hero">
@@ -40,7 +40,7 @@ export default function Home() {
         <div><div className="section-kicker">ACADEMIC KNOWLEDGE</div><h2>What scholars<br />need to <em>know.</em></h2><p>Aether is focused on the academic content itself: substantial notes that explain subjects, provide context and connect ideas across the WSC curriculum.</p><Link className="text-link" href="/repository">Browse the notes <ArrowRight size={15} /></Link></div>
         <div><div className="section-kicker">SKILLS & PREPARATION</div><h2>How scholars<br />learn to <em>compete.</em></h2><p>Msource provides the wider infrastructure for WSC preparation, including skills, strategies and practical competition guidance.</p><Link className="text-link" href="/about">See how Msource fits in <ArrowRight size={15} /></Link></div>
       </section>
-      <section className="home-pro"><div className="pro-icon"><LockKeyhole size={22} /></div><div><div className="section-kicker">RESTRICTED ADVANCED COLLECTION</div><h2>Aether Pro</h2><p>Advanced academic notes following the same curriculum, with additional depth. Access is available by request.</p></div><Link className="button-primary" href="/pro">Request access <ArrowRight size={15} /></Link></section>
+      <section className="home-pro"><div className="pro-icon advance-home-logo"><img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-advance-logo.png" alt="Aether Advance" /></div><div><div className="section-kicker advance-kicker">A SEPARATE RESEARCH DIVISION</div><h2>Aether Advance</h2><p>Advanced academic notes following the same curriculum, with additional depth. Access is available by request.</p></div><Link className="button-primary" href="/pro">Request access <ArrowRight size={15} /></Link></section>
       <NetworkFooter />
     </main>
   );
