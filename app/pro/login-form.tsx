@@ -45,7 +45,7 @@ export default function ProLoginForm() {
       />
       {error && <p className="pro-login-error" role="alert">{error}</p>}
       <button type="submit" disabled={loading || !password}>
-        {loading ? "CHECKING..." : "ENTER AETHER PRO"} <ArrowRight size={15} />
+        {loading ? "CHECKING..." : "ENTER AETHER ADVANCE"} <ArrowRight size={15} />
       </button>
     </form>
   );
