@@ -12,7 +12,7 @@ const achievements = [
 
 export default function AboutPage() {
   return <main className="inner-page">
-    <header className="inner-header"><Link href="/" className="inner-brand">aether<span>.</span><small>RESEARCH</small></Link><nav><Link href="/repository">Repository</Link><Link href="/pro">Aether Pro</Link></nav></header>
+    <header className="inner-header"><Link href="/" className="inner-brand">aether<span>.</span><small>RESEARCH</small></Link><nav><Link href="/repository">Repository</Link><Link href="/pro">Aether Advance</Link></nav></header>
     <section className="inner-hero"><Link href="/" className="back-link"><ArrowLeft size={14}/> HOME</Link><div className="section-kicker">ABOUT THE PROJECT</div><h1>Knowledge with<br/><em>context.</em></h1><p>Aether Research is the academic knowledge repository for the World Scholar&apos;s Cup. For 2027, its library is organised around the theme: {curriculumTheme}.</p></section>
 
     <section className="founder-section">
