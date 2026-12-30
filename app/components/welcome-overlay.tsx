@@ -32,11 +32,11 @@ export default function WelcomeOverlay() {
           <div className="welcome-slide">
             <div className="welcome-symbol"><LockKeyhole size={25}/></div>
             <div className="section-kicker">THE ADVANCED COLLECTION</div>
-            <h2 id="welcome-title">Meet Aether <em>Pro.</em></h2>
+            <h2 id="welcome-title">Meet Aether <em>Advance.</em></h2>
             <p className="welcome-lead">Go further than the syllabus.</p>
-            <p>Aether Pro is the advanced library within Aether Research: exceptionally detailed academic notes, deeper context and richer connections, organised around the same World Scholar’s Cup curriculum.</p>
+            <p>Aether Advance is the advanced library within Aether Research: exceptionally detailed academic notes, deeper context and richer connections, organised around the same World Scholar’s Cup curriculum.</p>
             <p>It is designed for scholars who want to explore a subject well beyond a quick revision sheet. Access is available by request.</p>
-            <Link className="welcome-inline-link" href="/pro" onClick={close}>Discover Aether Pro <ArrowRight size={15}/></Link>
+            <Link className="welcome-inline-link" href="/pro" onClick={close}>Discover Aether Advance <ArrowRight size={15}/></Link>
           </div>
         ) : (
           <div className="welcome-slide">
