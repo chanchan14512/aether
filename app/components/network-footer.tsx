@@ -1,7 +1,7 @@
 const partners = [
-  { name: "Saints WSC CCA Team", href: "https://saints-wsc-team.lovable.app", src: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/saints-wsc-logo.png", className: "network-saints" },
+  { name: "Saints WSC CCA Team", href: "https://saints-wsc-team.vercel.app", src: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/saints-wsc-logo.png", className: "network-saints" },
   { name: "Msource", href: "https://msource-delta.vercel.app/", src: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/msource-logo-2026.png", className: "network-msource" },
-  { name: "Aether Research", href: "https://msource-delta.vercel.app/aether", src: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png", className: "network-aether" },
+  { name: "Aether Research", href: "https://aether-chanchan8.vercel.app", src: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png", className: "network-aether" },
 ];
 
 export default function NetworkFooter() {
