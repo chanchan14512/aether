@@ -718,3 +718,30 @@ button, a, input { -webkit-tap-highlight-color: transparent; }
   .advance-brand-lockup img { width: min(210px, 100%); max-height: 90px; }
   .advance-brand-lockup > div { padding-left: 0; border-left: 0; border-top: 1px solid var(--advance-orange-line); padding-top: 12px; }
 }
+
+
+/* Header alignment: move the partner mark left and give the wordmark room */
+.site-header { padding-left: 4vw; }
+.site-header .brand-lockup {
+  margin-left: -1.5vw;
+  gap: clamp(18px, 2vw, 28px);
+}
+.site-header .msource-mark {
+  margin-right: 5px;
+}
+.site-header .brand-divider {
+  margin-left: 5px;
+  margin-right: 5px;
+}
+.site-header .aether-header-full-logo {
+  margin-left: 2px;
+}
+@media (max-width: 900px) {
+  .site-header { padding-left: 5vw; }
+  .site-header .brand-lockup { margin-left: -2vw; gap: 13px; }
+}
+@media (max-width: 620px) {
+  .site-header { padding-left: 6vw; }
+  .site-header .brand-lockup { margin-left: -2vw; gap: 9px; }
+  .site-header .msource-mark { margin-right: 1px; }
+}
