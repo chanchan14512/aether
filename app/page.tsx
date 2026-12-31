@@ -11,7 +11,7 @@ export default function Home() {
       <WelcomeOverlay />
       <header className="site-header">
         <Link className="brand-lockup" href="/" aria-label="Aether Research home">
-          <Image src="/aether/msource-logo.svg" alt="Msource logo" width={52} height={56} className="msource-mark" priority unoptimized />
+          <img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/msource-logo-2026.png" alt="Msource logo" width={52} height={56} className="msource-mark" />
           <span className="brand-divider" />
           <img src="https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png" alt="Aether Research" className="aether-header-full-logo" />
           <span className="brand-by">A MSOURCE PROJECT</span>
