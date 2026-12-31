@@ -653,3 +653,68 @@ button, a, input { -webkit-tap-highlight-color: transparent; }
     transition-duration: .01ms !important;
   }
 }
+
+
+/* Spacing and collision safeguards for the full Aether identity */
+.site-header .brand-lockup {
+  gap: clamp(12px, 1.5vw, 21px);
+  min-width: 0;
+  max-width: min(48vw, 570px);
+}
+.site-header .msource-mark {
+  width: 42px;
+  height: 44px;
+  flex: 0 0 42px;
+}
+.site-header .brand-divider {
+  flex: 0 0 1px;
+  margin: 0 4px;
+}
+.site-header .aether-header-full-logo {
+  width: clamp(104px, 10vw, 140px);
+  max-height: 76px;
+  flex: 0 1 140px;
+}
+.site-header .brand-by {
+  flex: 0 0 68px;
+  margin-left: 2px;
+}
+.site-header .main-nav { gap: clamp(14px, 2vw, 28px); }
+.hero-orbit {
+  width: min(47vw, 540px);
+  right: 3%;
+  opacity: .30;
+  pointer-events: none;
+}
+.hero-orbit .aether-hero-full-logo {
+  width: 76%;
+  height: 76%;
+  inset: 12% 0 auto auto;
+}
+.hero-copy { max-width: 680px; }
+.library-explainer { column-gap: 30px; }
+.library-explainer > img { flex: 0 0 118px; }
+.about-logo { margin-bottom: 16px; }
+.advance-brand-lockup { gap: 26px; }
+.advance-brand-lockup img { width: min(205px, 42%); flex: 0 0 auto; }
+.advance-brand-lockup > div { padding-left: 24px; min-width: 0; }
+@media (max-width: 900px) {
+  .site-header .brand-lockup { max-width: 56vw; gap: 10px; }
+  .site-header .aether-header-full-logo { width: 112px; }
+  .site-header .brand-by { flex-basis: 58px; font-size: 8px; }
+  .site-header .main-nav { gap: 13px; }
+  .hero-orbit { right: -5%; opacity: .22; }
+}
+@media (max-width: 620px) {
+  .site-header .brand-lockup { max-width: calc(100vw - 150px); gap: 8px; }
+  .site-header .msource-mark { width: 32px; height: 35px; flex-basis: 32px; }
+  .site-header .brand-divider { margin: 0 1px; }
+  .site-header .aether-header-full-logo { width: 94px; max-height: 58px; }
+  .site-header .brand-by { display: none; }
+  .hero-orbit { width: 95vw; right: -48%; top: 43%; opacity: .13; }
+  .hero-orbit .aether-hero-full-logo { width: 78%; height: 70%; }
+  .library-explainer { column-gap: 14px; }
+  .advance-brand-lockup { gap: 16px; }
+  .advance-brand-lockup img { width: min(210px, 100%); max-height: 90px; }
+  .advance-brand-lockup > div { padding-left: 0; border-left: 0; border-top: 1px solid var(--advance-orange-line); padding-top: 12px; }
+}
