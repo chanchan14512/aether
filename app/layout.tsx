@@ -6,8 +6,9 @@ export const metadata: Metadata = {
   description:
     "A long-form academic notes repository organised around the World Scholar's Cup 2027 curriculum theme, How Did We Get Here? A Msource project.",
   icons: {
-    icon: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png",
-    apple: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png",
+    icon: [{ url: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png", type: "image/png" }],
+    shortcut: ["https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png"],
+    apple: [{ url: "https://raw.githubusercontent.com/chanchan14512/msource/main/assets/aether-logo-2026.png", type: "image/png" }],
   },
 };
 
